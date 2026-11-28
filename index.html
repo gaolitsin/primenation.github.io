@@ -1,0 +1,1178 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PRIMENATION | Apoie o Projeto</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #080d12;
+    --surface: #101820;
+    --surface2: #14232b;
+    --cyan: #3bdbc3;
+    --cyan-dark: #087e83;
+    --muted: #91a4ae;
+    --border: #253943;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+    width: min(1100px, 100% - 40px);
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #080d12ed;
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #ffffff0d;
+}
+
+.nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 47px;
+    height: 47px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.brand-name span {
+    color: var(--cyan);
+}
+
+.nav-links {
+    display: flex;
+    gap: 27px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+.nav-button {
+    background: var(--cyan);
+    color: #061514;
+    padding: 11px 17px;
+    border-radius: 9px;
+    font-size: 10px;
+    font-weight: 900;
+    transition: .2s;
+}
+
+.nav-button:hover {
+    background: #79f4df;
+    transform: translateY(-2px);
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    padding: 95px 0 85px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: var(--cyan-dark);
+    opacity: .13;
+    filter: blur(140px);
+    border-radius: 50%;
+    top: -250px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 25px;
+    filter: drop-shadow(0 0 25px #3bdbc333);
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 15px;
+    border: 1px solid #3bdbc344;
+    border-radius: 30px;
+    background: #3bdbc310;
+    color: var(--cyan);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.live-dot {
+    width: 7px;
+    height: 7px;
+    background: var(--cyan);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--cyan);
+}
+
+.hero h1 {
+    font-size: clamp(34px, 7vw, 67px);
+    line-height: 1.12;
+    font-weight: 900;
+    letter-spacing: -2.5px;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--cyan);
+    text-shadow: 0 0 35px #3bdbc333;
+}
+
+.hero-description {
+    max-width: 620px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.primary-button, .secondary-button {
+    padding: 15px 23px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 900;
+    transition: .25s;
+}
+
+.primary-button {
+    background: var(--cyan);
+    color: #071514;
+    box-shadow: 0 0 25px #3bdbc322;
+}
+
+.primary-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px #3bdbc344;
+}
+
+.secondary-button {
+    border: 1px solid var(--border);
+    color: white;
+    background: #ffffff05;
+}
+
+.secondary-button:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-tag {
+    color: var(--cyan);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: clamp(25px, 4vw, 37px);
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* PROGRESS */
+
+.progress-card {
+    background:
+        radial-gradient(ellipse at 90% 0%, #087e8328, transparent 55%),
+        linear-gradient(135deg, #101e26, #0c151c);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 32px;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.progress-title {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.progress-number {
+    font-size: clamp(32px, 6vw, 48px);
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.progress-number span {
+    color: var(--cyan);
+}
+
+.percent-box {
+    background: #3bdbc318;
+    border: 1px solid #3bdbc344;
+    padding: 13px 17px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.percent-box strong {
+    color: var(--cyan);
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.percent-box small {
+    display: block;
+    color: var(--muted);
+    font-size: 8px;
+    font-weight: 800;
+    margin-top: 4px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 17px;
+    background: #263740;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #087e83, #3bdbc3);
+    border-radius: 30px;
+    box-shadow: 0 0 20px #3bdbc355;
+    transition: width 1.2s ease;
+}
+
+.progress-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.progress-stat small {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.progress-stat strong {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.progress-stat.right {
+    text-align: right;
+}
+
+.progress-note {
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    margin-top: 22px;
+    color: #a6bec3;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* FEATURED 45K */
+
+.featured {
+    margin-top: 38px;
+    border: 1px solid #3bdbc366;
+    border-radius: 20px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #10272b, #101820);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    box-shadow: 0 15px 50px #0004;
+}
+
+.featured-image {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #071719;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    max-height: 330px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.featured-content {
+    padding: 35px;
+}
+
+.featured-label {
+    display: inline-block;
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #3bdbc31b;
+    color: var(--cyan);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.featured-content h3 {
+    font-size: 31px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.featured-content h3 span {
+    color: var(--cyan);
+}
+
+.featured-content p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 23px;
+}
+
+.featured-button {
+    display: block;
+    text-align: center;
+    padding: 16px;
+    border-radius: 10px;
+    background: var(--cyan);
+    color: #061514;
+    font-size: 11px;
+    font-weight: 900;
+    transition: .2s;
+}
+
+.featured-button:hover {
+    background: #7af5df;
+    transform: translateY(-3px);
+}
+
+/* DONATION GRID */
+
+.donation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.donation-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 21px;
+    transition: .25s;
+}
+
+.donation-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--cyan-dark);
+    background: #14232b;
+}
+
+.donation-value {
+    font-size: 25px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.donation-value span {
+    font-size: 10px;
+    color: var(--cyan);
+}
+
+.donation-description {
+    font-size: 10px;
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.donation-button {
+    display: block;
+    text-align: center;
+    padding: 12px 8px;
+    background: #17363a;
+    border: 1px solid #27615f;
+    color: var(--cyan);
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 900;
+    transition: .2s;
+}
+
+.donation-button:hover {
+    background: var(--cyan);
+    color: #071514;
+}
+
+/* WHY DONATE */
+
+.why-card {
+    border: 1px solid var(--border);
+    background:
+        radial-gradient(ellipse at 100% 0%, #087e8320, transparent 50%),
+        var(--surface);
+    border-radius: 20px;
+    padding: 35px;
+}
+
+.why-card h2 {
+    font-size: clamp(24px, 4vw, 35px);
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.why-card h2 span {
+    color: var(--cyan);
+}
+
+.why-card p {
+    color: #a8b9c1;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 16px;
+}
+
+.why-card p:last-child {
+    margin-bottom: 0;
+}
+
+.quote {
+    border-left: 3px solid var(--cyan);
+    padding: 14px 18px;
+    background: #3bdbc30b;
+    border-radius: 0 10px 10px 0;
+    margin-top: 22px;
+    color: white;
+    font-size: 12px;
+    line-height: 1.9;
+    font-weight: 700;
+}
+
+/* FINAL CTA */
+
+.final-cta {
+    text-align: center;
+    padding: 65px 25px;
+    border: 1px solid #3bdbc344;
+    border-radius: 20px;
+    background:
+        radial-gradient(ellipse at center, #087e8329, transparent 70%),
+        #0c171d;
+}
+
+.final-cta h2 {
+    font-size: clamp(25px, 5vw, 42px);
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.final-cta h2 span {
+    color: var(--cyan);
+}
+
+.final-cta p {
+    max-width: 530px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.final-cta .primary-button {
+    display: inline-block;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 75px;
+    border-top: 1px solid #ffffff12;
+    padding: 35px 0;
+    background: #070b10;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-brand img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.footer-brand strong {
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.footer-brand strong span {
+    color: var(--cyan);
+}
+
+.footer-text {
+    color: #71838d;
+    font-size: 9px;
+    text-align: right;
+    line-height: 1.8;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 760px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .featured {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image {
+        min-height: 220px;
+    }
+
+    .featured-content {
+        padding: 25px;
+    }
+
+    .donation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .progress-card {
+        padding: 22px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+}
+
+@media(max-width: 420px) {
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .nav-button {
+        padding: 10px;
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .progress-card {
+        padding: 17px;
+    }
+
+    .progress-number {
+        font-size: 28px;
+    }
+
+    .percent-box strong {
+        font-size: 21px;
+    }
+
+    .progress-stat strong {
+        font-size: 11px;
+    }
+
+    .donation-grid {
+        gap: 9px;
+    }
+
+    .donation-card {
+        padding: 15px 11px;
+    }
+
+    .donation-value {
+        font-size: 21px;
+    }
+
+    .featured-content h3 {
+        font-size: 26px;
+    }
+
+    .why-card {
+        padding: 23px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-text {
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- CABEÇALHO -->
+
+<header>
+    <div class="container nav">
+
+        <a href="#inicio" class="brand">
+            <img src="https://i.postimg.cc/6Q6Fv3Qb/1795816634115.png" alt="PrimeNation">
+            <div class="brand-name">
+                PRIME<span>NATION</span>
+            </div>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#inicio">INÍCIO</a>
+            <a href="#arrecadacao">ARRECADAÇÃO</a>
+            <a href="#doacoes">DOAR ROBUX</a>
+            <a href="#sobre">SOBRE</a>
+        </nav>
+
+        <a href="#doacoes" class="nav-button">APOIAR PROJETO</a>
+
+    </div>
+</header>
+
+<!-- APRESENTAÇÃO -->
+
+<section class="hero" id="inicio">
+    <div class="container hero-content">
+
+        <img
+            class="hero-logo"
+            src="https://i.postimg.cc/6Q6Fv3Qb/1795816634115.png"
+            alt="Logo PrimeNation"
+        >
+
+        <div class="eyebrow">
+            <span class="live-dot"></span>
+            UM PROJETO EM CONSTRUÇÃO
+        </div>
+
+        <h1>
+            O PRÓXIMO NÍVEL<br>
+            COMEÇA <span>AQUI.</span>
+        </h1>
+
+        <p class="hero-description">
+            Estamos construindo algo grande.
+            A PRIMENATION está trabalhando para transformar
+            uma ideia em um jogo completo no Roblox.
+            E você pode fazer parte dessa história.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#doacoes" class="primary-button">
+                APOIAR A PRIMENATION →
+            </a>
+
+            <a href="#sobre" class="secondary-button">
+                CONHECER O PROJETO
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ARRECADAÇÃO -->
+
+<section class="section" id="arrecadacao">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="section-tag">NOSSO OBJETIVO</div>
+            <h2>Estamos chegando lá.</h2>
+            <p>
+                Cada Robux arrecadado nos aproxima da conclusão
+                do projeto. Acompanhe nosso progresso!
+            </p>
+        </div>
+
+        <div class="progress-card">
+
+            <div class="progress-top">
+                <div>
+                    <div class="progress-title">TOTAL ARRECADADO</div>
+                    <div class="progress-number">
+                        <span id="total">0</span>
+                        <span style="font-size:15px; letter-spacing:0;">/ 45.000</span>
+                    </div>
+                </div>
+
+                <div class="percent-box">
+                    <strong id="percentage">0%</strong>
+                    <small>CONCLUÍDO</small>
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+
+            <div class="progress-bottom">
+                <div class="progress-stat">
+                    <small>ARRECADADO</small>
+                    <strong id="collected">0 Robux</strong>
+                </div>
+
+                <div class="progress-stat right">
+                    <small>FALTAM</small>
+                    <strong id="remaining">45.000 Robux</strong>
+                </div>
+            </div>
+
+            <div class="progress-note" id="progressNote">
+                Estamos no começo da jornada. Sua contribuição
+                pode fazer parte dessa conquista!
+            </div>
+
+        </div>
+
+        <!-- DESTAQUE 45K -->
+
+        <div class="featured">
+
+            <div class="featured-image">
+                <img
+                    src="https://i.postimg.cc/QN2KKQVs/Picsart-26-11-28-17-15-14-686.jpg"
+                    alt="Game Pass de 45.000 Robux"
+                >
+            </div>
+
+            <div class="featured-content">
+
+                <div class="featured-label">
+                    APOIO MÁXIMO · DESTAQUE
+                </div>
+
+                <h3>
+                    45.000 <span>ROBUX</span>
+                </h3>
+
+                <p>
+                    Quer contribuir com a meta completa de uma só vez?
+                    Esta é a opção de apoio máximo da PRIMENATION.
+                    Uma contribuição que representa um grande passo
+                    para a conclusão do jogo!
+                </p>
+
+                <a
+                    href="https://www.roblox.com/pt/game-pass/2102095163/45K-PAGA-TUDO"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="featured-button"
+                >
+                    APOIAR COM 45.000 ROBUX →
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- OPÇÕES DE DOAÇÃO -->
+
+<section class="section" id="doacoes">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="section-tag">ESCOLHA COMO APOIAR</div>
+            <h2>Qualquer contribuição importa.</h2>
+            <p>
+                Escolha uma das opções abaixo para acessar
+                a respectiva Game Pass no Roblox.
+            </p>
+        </div>
+
+        <div class="donation-grid">
+
+            <div class="donation-card">
+                <div class="donation-value">16 <span>ROBUX</span></div>
+                <p class="donation-description">Pequeno apoio</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1648253047/16-robux" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">25 <span>ROBUX</span></div>
+                <p class="donation-description">Pequeno apoio</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649184130/25-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">50 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio à criação</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1676454577/50-robux" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">100 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio à criação</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649082172/100-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">150 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio à criação</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649587803/150-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">200 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio especial</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649625788/200-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">250 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio especial</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649816350/250-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">300 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio especial</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649240157/300-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">350 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio especial</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649270183/350-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">400 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio especial</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1650050314/400-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">450 <span>ROBUX</span></div>
+                <p class="donation-description">Grande apoio</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649404126/450-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">500 <span>ROBUX</span></div>
+                <p class="donation-description">Grande apoio</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649330098/500-robux-doa-o" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">1.000 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio premium</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1649878424/1K-ROBUX-DOA-O" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">2.000 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio premium</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1999712467/2K-ROBUX" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+            <div class="donation-card">
+                <div class="donation-value">10.000 <span>ROBUX</span></div>
+                <p class="donation-description">Apoio extraordinário</p>
+                <a class="donation-button" href="https://www.roblox.com/pt/game-pass/1998272459/DOA-O-DE-10K" target="_blank" rel="noopener noreferrer">DOAR AGORA →</a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- POR QUE DOAR -->
+
+<section class="section" id="sobre">
+    <div class="container">
+
+        <div class="why-card">
+
+            <div class="section-tag">POR TRÁS DO PROJETO</div>
+
+            <h2>
+                POR QUE APOIAR A<br>
+                <span>PRIMENATION?</span>
+            </h2>
+
+            <p>
+                Para conseguirmos concluir o nosso jogo,
+                estamos arrecadando Robux, a moeda virtual
+                do Roblox, para alcançar os recursos necessários
+                para finalizar o desenvolvimento.
+            </p>
+
+            <p>
+                Em vez de pedir dinheiro diretamente,
+                decidimos criar uma maneira de apoiar o projeto
+                utilizando as próprias Game Passes do Roblox.
+            </p>
+
+            <p>
+                Cada contribuição, independentemente do tamanho,
+                ajuda a impulsionar essa criação e nos aproxima
+                do lançamento.
+            </p>
+
+            <div class="quote">
+                Então, se você puder, quiser e realmente desejar
+                apoiar, doe! Sua contribuição fará parte da
+                construção desse jogo.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="final-cta">
+
+            <div class="section-tag">FAÇA PARTE DESSA HISTÓRIA</div>
+
+            <h2>
+                O FUTURO DA<br>
+                <span>PRIMENATION</span>
+                COMEÇA COM VOCÊ.
+            </h2>
+
+            <p>
+                Não importa o tamanho da contribuição.
+                O importante é fazer parte dessa jornada.
+                Vamos construir esse projeto juntos!
+            </p>
+
+            <a href="#doacoes" class="primary-button">
+                QUERO APOIAR →
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- RODAPÉ -->
+
+<footer>
+    <div class="container footer-content">
+
+        <div class="footer-brand">
+            <img src="https://i.postimg.cc/6Q6Fv3Qb/1795816634115.png" alt="PrimeNation">
+            <strong>PRIME<span>NATION</span></strong>
+        </div>
+
+        <div class="footer-text">
+            UM PROJETO FEITO COM DEDICAÇÃO.<br>
+            PRIMENATION © 2026 — TODOS OS DIREITOS RESERVADOS.
+        </div>
+
+    </div>
+</footer>
+
+<!-- ATUALIZAÇÃO DA ARRECADAÇÃO -->
+
+<script>
+
+// ======================================
+// ALTERE SOMENTE ESTE VALOR:
+// ======================================
+
+const arrecadado = 0;
+
+// META TOTAL
+const meta = 45000;
+
+// ======================================
+
+const valor = Math.min(meta, Math.max(0, arrecadado));
+const restante = meta - valor;
+const porcentagem = (valor / meta) * 100;
+
+function formatar(numero) {
+    return Math.floor(numero).toLocaleString("pt-BR");
+}
+
+document.getElementById("total").textContent = formatar(valor);
+
+document.getElementById("percentage").textContent =
+    porcentagem.toFixed(1).replace(".", ",") + "%";
+
+document.getElementById("progress").style.width =
+    porcentagem + "%";
+
+document.getElementById("collected").textContent =
+    formatar(valor) + " Robux";
+
+document.getElementById("remaining").textContent =
+    formatar(restante) + " Robux";
+
+if (restante === 0) {
+    document.getElementById("progressNote").textContent =
+        "META CONCLUÍDA! Obrigado a todos que fizeram parte dessa conquista!";
+
+} else {
+    document.getElementById("progressNote").textContent =
+        "Cada contribuição nos aproxima da conclusão do projeto. Obrigado por apoiar a PRIMENATION!";
+}
+
+</script>
+
+</body>
+</html>
